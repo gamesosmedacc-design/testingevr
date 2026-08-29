@@ -1,0 +1,13 @@
+body {
+    display: flex;
+    flex-direction: column;
+    gap: 200px;
+}
+
+.container {
+    width: 100vw;
+    background-color: brown;
+    color: white;
+}
+
+/* php artisan serve */
